@@ -1,0 +1,4 @@
+error: rustc 1.91.1 is not supported by the following packages:
+  physics@0.1.0 requires rustc 1.92
+  physics@0.1.0 requires rustc 1.92
+
